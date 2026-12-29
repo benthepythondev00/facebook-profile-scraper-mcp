@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "facebook-profile-scraper-mcp": {
+      "url": "https://facebook-profile-scraper-mcp.mcpize.run/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_MCPIZE_API_KEY"
+      }
+    }
+  }
+}

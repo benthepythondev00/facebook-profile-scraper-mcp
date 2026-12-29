@@ -1,0 +1,8 @@
+{
+  "server": "facebook-profile-scraper-mcp",
+  "endpoint": "https://facebook-profile-scraper-mcp.mcpize.run/mcp",
+  "tool": "get_facebook_profiles",
+  "arguments": null,
+  "captured_at": "2026-12-05",
+  "source": "MCPize listing long description (https://mcpize.com/mcp/facebook-profile-scraper-mcp), read 2026-12-29"
+}

@@ -1,0 +1,140 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/facebook-profile-scraper-mcp",
+  "title": "Facebook Profile Scraper MCP: 20 Public Data Tools, No Login",
+  "description": "Public Facebook profiles, Pages, posts, Instagram emails, TikTok Explore trending and Upwork jobs.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/facebook-profile-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://mcpize.com/mcp/facebook-profile-scraper-mcp",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://facebook-profile-scraper-mcp.mcpize.run/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional when paying per call via x402 ($0.01 USDC on Base across all 20 tools). Required for MCPize Free and paid keys from https://mcpize.com/mcp/facebook-profile-scraper-mcp, sent as 'Bearer <key>'. Plans: Free $0 (50 calls/month); Pro $9/month (491 calls/month); Business $29/month (1,584 calls/month).",
+          "placeholder": "Bearer <key>",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "bearer_or_x402",
+        "header": "Authorization",
+        "format": "Bearer <key>",
+        "signupUrl": "https://mcpize.com/mcp/facebook-profile-scraper-mcp",
+        "x402": {
+          "protocol": "x402",
+          "network": "base",
+          "asset": "USDC",
+          "pricePerCallUsdc": "0.01",
+          "keyless": true
+        }
+      },
+      "tools": [
+        {
+          "name": "check_facebook_profile_activity",
+          "description": "Check audience size and latest posting activity for 1-10 public Facebook profiles or."
+        },
+        {
+          "name": "get_douyin_videos",
+          "description": "Get Douyin videos by link, share message or id with a no-watermark MP4 link, caption."
+        },
+        {
+          "name": "get_facebook_page_contacts",
+          "description": "Extract compact lead-enrichment contact fields from 1-10 public Facebook Pages or."
+        },
+        {
+          "name": "get_facebook_page_posts",
+          "description": "Get public Facebook Page or profile posts with text, date, reactions, comments, shares."
+        },
+        {
+          "name": "get_facebook_profiles",
+          "description": "Fetch full public Facebook profile or Page records for 1-10 URLs, usernames, or numeric."
+        },
+        {
+          "name": "get_instagram_highlights",
+          "description": "Get public Instagram story highlights with every story's media, date, links and mentions."
+        },
+        {
+          "name": "get_instagram_profiles",
+          "description": "Get public Instagram profiles with followers, bio, bio emails and phones, real bio link."
+        },
+        {
+          "name": "get_instagram_reel_transcripts",
+          "description": "Transcribe the spoken text of public Instagram Reels by username or Reel link, with."
+        },
+        {
+          "name": "get_tiktok_profile_videos",
+          "description": "Get all public videos of TikTok profiles from newest back to the first post, with views."
+        },
+        {
+          "name": "get_tiktok_profiles",
+          "description": "Get exact followers, likes, bio, bio link and recent videos for public TikTok profiles."
+        },
+        {
+          "name": "get_tiktok_trending_videos",
+          "description": "Get trending TikTok videos from the Explore feed by country and category, no TikTok."
+        },
+        {
+          "name": "get_tiktok_videos",
+          "description": "Get TikTok profile videos or single video posts with exact stats, dates, author bio and."
+        },
+        {
+          "name": "search_businesses_for_sale",
+          "description": "Search BusinessesForSale.com acquisition listings with asking price, revenue, cash flow."
+        },
+        {
+          "name": "search_etsy_listings",
+          "description": "Search Etsy listings by keyword, listing link or shop with price, tags, photos."
+        },
+        {
+          "name": "search_expired_domains",
+          "description": "Search ExpiredDomains.net deleted and expired domains with backlinks, pop, archive age."
+        },
+        {
+          "name": "search_furnished_finder_rentals",
+          "description": "Search US monthly furnished rentals on Furnished Finder with rent, beds, baths."
+        },
+        {
+          "name": "search_github_repositories",
+          "description": "Search GitHub repositories or fetch exact repositories, with stars, language mix, topics."
+        },
+        {
+          "name": "search_gleif_companies",
+          "description": "Search the GLEIF global LEI registry for companies by name or LEI code, with status."
+        },
+        {
+          "name": "search_tiktok_ads",
+          "description": "Search the TikTok Ad Library for competitor ads by advertiser, keyword or ad link, with."
+        },
+        {
+          "name": "search_upwork_jobs",
+          "description": "Search public Upwork jobs with budget or hourly range, skills, proposals and client."
+        }
+      ],
+      "pricing": {
+        "free": "$0 for 50 calls/month",
+        "pro": "$9/month for 491 calls/month",
+        "business": "$29/month for 1,584 calls/month",
+        "x402": "$0.01 USDC on Base per call (keyless HTTP 402)"
+      },
+      "documentationUrl": "https://mcpize.com/mcp/facebook-profile-scraper-mcp",
+      "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/facebook-profile-scraper-mcp"
+    }
+  },
+  "icons": [
+    {
+      "src": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/OrNCCV6o1j55LyOTZ-actor-FkkLr1flBtJOzLL5E-dVW3zhxj6k-fec-candidates-scraper.png",
+      "mimeType": "image/png"
+    }
+  ]
+}

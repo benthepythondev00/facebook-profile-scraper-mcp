@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "mcpize-api-key",
+      "description": "MCPize API key for Facebook Profile Scraper: Public Profiles, Pages & 17 More Sources",
+      "password": true
+    }
+  ],
+  "servers": {
+    "facebook-profile-scraper-mcp": {
+      "type": "http",
+      "url": "https://facebook-profile-scraper-mcp.mcpize.run/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:mcpize-api-key}"
+      }
+    }
+  }
+}

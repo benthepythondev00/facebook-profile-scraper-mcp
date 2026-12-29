@@ -1,0 +1,25 @@
+{
+  "name": "facebook-profile-scraper-mcp",
+  "version": "1.0.0",
+  "description": "Read public Facebook profiles and Pages plus 17 more public sources for AI agents: exact followers, bio, email, phone, address, Page posts, Instagram profiles with bio emails, related accounts and latest-post engagement, highlights and Reel transcripts, TikTok profiles, videos, Explore trending by country and 21 categories, no TikTok login, ads...",
+  "license": "MIT",
+  "homepage": "https://mcpize.com/mcp/facebook-profile-scraper-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benthepythondev00/facebook-profile-scraper-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "mcpize",
+    "claude-code",
+    "cursor",
+    "vscode",
+    "chatgpt",
+    "ai-agents",
+    "streamable-http",
+    "facebook",
+    "facebook-profile"
+  ]
+}

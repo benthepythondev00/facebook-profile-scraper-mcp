@@ -1,0 +1,24 @@
+{
+  "profileId": "4",
+  "pageId": "111895498378878",
+  "url": "https://www.facebook.com/zuck",
+  "username": "zuck",
+  "name": "Mark Zuckerberg",
+  "profileType": "profile",
+  "accountType": "Profile · Public figure",
+  "category": "Public figure",
+  "verified": true,
+  "bio": "Bringing the world closer together.",
+  "followers": 121487993,
+  "talkingAbout": 965837,
+  "work": [
+    "Founder and CEO at Meta",
+    "Works at Biohub"
+  ],
+  "education": [
+    "Studied Computer Science and Psychology at Harvard University"
+  ],
+  "currentCity": "Palo Alto, California",
+  "postsVisible": true,
+  "latestPostAt": "2026-11-18T19:12:04+00:00"
+}

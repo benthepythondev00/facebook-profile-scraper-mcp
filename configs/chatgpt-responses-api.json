@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "facebook-profile-scraper-mcp",
+      "server_url": "https://facebook-profile-scraper-mcp.mcpize.run/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_MCPIZE_API_KEY"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Check recent posting activity for Facebook page 4"
+}
